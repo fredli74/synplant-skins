@@ -17,6 +17,7 @@ Skin Previews
   <img src="Synplant%20Skins/Orchard/thumbnail.png" alt="Orchard" width="200" />
   <img src="Synplant%20Skins/Greyone/thumbnail.png" alt="Greyone" width="200" />
   <img src="Synplant%20Skins/Nightshift/Nightshift.png" alt="Nightshift" width="200" />
+  <img src="Synplant%20Skins/Jingle%20Sprouts/thumbnail.png" alt="Jingle Sprouts" width="200" />
   <img src="Synplant%20Skins/factory/factory.png" alt="Factory" width="200" />
 </p>
 
